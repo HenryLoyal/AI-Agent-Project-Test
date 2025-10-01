@@ -1,0 +1,32 @@
+llm:
+  model: "hf.co/RichardErkhov/mlfoundations-dev_-_mistral_7b_0-3_oh-dcft-v3.1-llama-3.1-nemotron-70b-gguf:Q4_K_M"
+  base_url: "http://localhost:11434"
+  api_base_url: "http://localhost:11434/api"
+  timeout: 30
+
+memory:
+  checkpoint_dir: "checkpoints"
+
+file_management:
+  base_directory: "./projects"
+  default_file_permissions: 0o644
+
+http_api:
+  base_url: "http://localhost:8000/api"
+  timeout: 30
+  max_retries: 3
+
+ollama_client:
+  model: "hf.co/RichardErkhov/mlfoundations-dev_-_mistral_7b_0-3_oh-dcft-v3.1-llama-3.1-nemotron-70b-gguf:Q4_K_M"
+  base_url: "http://localhost:11434"
+  api_endpoint: "/api/chat"
+  timeout: 30
+
+logging:
+  level: "INFO"
+  file: "orchestrator.log"
+
+constants:
+  max_tasks_per_project: 10
+  default_task_timeout: 3600
+
